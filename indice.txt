@@ -1,3 +1,4 @@
 Capitulo 1: Introducción a Git
 Capitulo 2: Flujo de trabajo básico
-Capitulo 3: Repositorios remotos[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[í[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[A[A[B[C[C[C[í[í[D[B[B[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[D[D[D[D[D[D[D
+Capitulo 3: Gestión de ramas
+Capítulo 4: Repositorio remotos
